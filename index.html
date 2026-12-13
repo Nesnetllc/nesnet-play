@@ -306,6 +306,22 @@
       font-style: italic;
     }
 
+    /* Full width: Engineering Projects */
+    .engineering {
+      width: 100%;
+      max-width: 1280px;
+      margin-top: 3.5rem;
+    }
+
+    .engineering .pane-title {
+      font-size: clamp(2rem, 6vw, 3rem);
+    }
+
+    .engineering .doc-desc {
+      font-size: 1.05rem;
+      color: #ccc;
+    }
+
     .footer-note {
       margin-top: 3.5rem;
       max-width: 42rem;
@@ -529,6 +545,23 @@
     </section>
 
   </main>
+
+  <!-- ENGINEERING PROJECTS -->
+  <section class="pane engineering" aria-labelledby="heading-engineering">
+    <div class="pane-header">
+      <h2 class="pane-title" id="heading-engineering">Engineering Projects</h2>
+      <span class="pane-badge">Builds &amp; Prototypes</span>
+    </div>
+
+    <!-- Solar Thermo Tube -->
+    <a class="doc-card" href="https://github.com/Len4nesnet/Solar-Thermo-Tube/blob/main/docs/wiki/Home.md" target="_blank" rel="noopener noreferrer">
+      <div class="doc-info">
+        <div class="doc-title">Solar Thermo Tube</div>
+        <div class="doc-desc">Sun-heated can tube that makes a little electricity, with every prototype listed</div>
+      </div>
+      <span class="doc-badge wiki">Wiki</span>
+    </a>
+  </section>
 
   <footer class="footer-note">
     <p>You must be signed in to Roblox and an authorized member of the Nesnet organization to access unreleased experiences and internal repository docs.</p>
